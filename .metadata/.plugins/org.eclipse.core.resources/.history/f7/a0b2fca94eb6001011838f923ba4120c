@@ -1,0 +1,12 @@
+package com.klef.repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.klef.model.Student;
+
+@Repos
+public interface StudentRepository extends JpaRepository<Student, Integer> 
+{
+	
+
+}

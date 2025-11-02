@@ -1,0 +1,25 @@
+package com.klef.controller;
+
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+public class UserController 
+{
+	@GetMapping("/")
+	public String demo() 
+	{
+		return "Project Demo Page";
+	}
+	
+	@GetMapping("login")
+	public String Login() {
+		return "Login Page";
+	}
+	
+	public ResponseEntity<String> Test(){
+		
+	}
+
+}

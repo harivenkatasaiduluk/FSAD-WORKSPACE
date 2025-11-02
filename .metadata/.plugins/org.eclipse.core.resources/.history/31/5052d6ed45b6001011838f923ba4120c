@@ -1,0 +1,9 @@
+package com.klef.model;
+
+public class Student 
+{
+	private int id;
+	
+	
+
+}
