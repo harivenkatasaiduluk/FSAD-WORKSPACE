@@ -1,0 +1,12 @@
+package com.klef.model;
+
+import jakarta.persistence.Id;
+
+public class Admin 
+{
+	
+	@Id
+	
+	
+
+}

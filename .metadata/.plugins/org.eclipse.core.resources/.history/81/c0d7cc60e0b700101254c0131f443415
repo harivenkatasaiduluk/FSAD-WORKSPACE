@@ -1,0 +1,19 @@
+package com.klef.service;
+
+import org.springframework.stereotype.Service;
+
+import com.klef.model.Admin;
+import com.klef.repository.AdminRepository;
+
+@Service
+public class AdminServiceImpl implements AdminService 
+{
+	private AdminRepository adminRepository;
+
+	@Override
+	public Admin checkAdminLogin(Admin a) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

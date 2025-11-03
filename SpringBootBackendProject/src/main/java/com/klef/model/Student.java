@@ -12,7 +12,7 @@ public class Student
 	//step 1 : Properties
 	@Id  //primary key => not null + unique
 	@Column(name = "sid")
-	private int id;
+	private long id;
 	@Column(name = "sname" , length = 50 , nullable = false)
 	private String name;
 	@Column(nullable = false)
@@ -25,10 +25,10 @@ public class Student
 	private String contact;
 	
 	//step 2 : Setter and Getter methods
-	public int getId() {
+	public long getId() {
 		return id;
 	}
-	public void setId(int id) {
+	public void setId(long id) {
 		this.id = id;
 	}
 	public String getName() {

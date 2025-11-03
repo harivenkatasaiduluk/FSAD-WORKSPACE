@@ -22,9 +22,9 @@ public class StudentServiceImpl implements StudentService
 	}
 
 	@Override
-	public List<Student> viewAllStudents() {
-		// TODO Auto-generated method stub
-		return null;
+	public List<Student> viewAllStudents() 
+	{
+		return repository.findAll();
 	}
 
 }

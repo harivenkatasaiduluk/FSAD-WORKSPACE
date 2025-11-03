@@ -1,0 +1,10 @@
+package com.klef.model;
+
+public class Admin 
+{
+	
+	@id
+	
+	
+
+}
