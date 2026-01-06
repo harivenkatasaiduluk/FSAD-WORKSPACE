@@ -1,7 +1,0 @@
-package com.klef.service;
-
-public interface AdminService 
-{
-	public Admin checkAdminLogin
-
-}

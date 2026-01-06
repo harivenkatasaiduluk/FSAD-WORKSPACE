@@ -1,13 +1,10 @@
 package com.klef.controller;
 
-import java.util.List;
-
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.klef.model.Student;
 import com.klef.service.StudentService;
 
 @RestController
@@ -23,11 +20,7 @@ public class StudentController
 		return "Student Controller Home Page";
 	}
 	
-	@GetMapping("/viewall")
-	public List<Student> viewallstudents()
-	{
-		return service.viewAllStudents();
-	}
+	
 	
 
 }

@@ -1,6 +1,0 @@
-package com.klef.service;
-
-@See
-public class AdminServiceImpl {
-
-}

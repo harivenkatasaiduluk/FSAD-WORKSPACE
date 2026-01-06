@@ -1,0 +1,5 @@
+package com.klef.configuration;
+
+public class SwaggerConfig {
+
+}

@@ -3,6 +3,9 @@
 //import viteLogo from '/vite.svg'
 //import './App.css'
 
+import { BrowserRouter } from "react-router-dom"
+import NavBar from "./pages/NavBar"
+
 function App() {
 
   return (
@@ -10,6 +13,10 @@ function App() {
     <div>
    <h1>Student Certification Portal</h1>
    <h2>3rd Year CSE</h2>
+   <BrowserRouter>
+   <NavBar/>
+   </BrowserRouter>
+   
    </div>
 
   )

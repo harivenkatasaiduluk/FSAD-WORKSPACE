@@ -23,6 +23,8 @@ public class Student
 	private String email;
 	@Column(name = "scontact",length = 15 , nullable = false,unique = true)
 	private String contact;
+	@Column(length=30,nullable = false)
+	private String password;
 	
 	//step 2 : Setter and Getter methods
 	public long getId() {
@@ -60,6 +62,12 @@ public class Student
 	}
 	public void setContact(String contact) {
 		this.contact = contact;
+	}
+	public String getPassword() {
+		return password;
+	}
+	public void setPassword(String password) {
+		this.password = password;
 	}
 	
 	
